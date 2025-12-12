@@ -47,6 +47,8 @@ graph TD
     style M fill:#16a34a,stroke:#15803d,stroke-width:2px,color:#fff
     style Analytics_Engine fill:#edf2f7,stroke:#cbd5e0,stroke-dasharray: 5 5
     style ML_Core fill:#edf2f7,stroke:#cbd5e0,stroke-dasharray: 5 5
+    
+    linkStyle default stroke:#000000,stroke-width:1px;
 ```
 
 ---
