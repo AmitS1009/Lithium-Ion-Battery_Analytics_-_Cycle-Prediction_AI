@@ -43,10 +43,10 @@ graph TD
     G --> M[Final PDF Report];
     L --> M;
     
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style M fill:#ccf,stroke:#333,stroke-width:2px
-    style Analytics_Engine fill:#ff9,stroke:#333
-    style ML_Core fill:#9f9,stroke:#333
+    style A fill:#fff,stroke:#333,stroke-width:1px
+    style M fill:#fff,stroke:#333,stroke-width:1px
+    style Analytics_Engine fill:#fafafa,stroke:#999,stroke-dasharray: 5 5
+    style ML_Core fill:#fafafa,stroke:#999,stroke-dasharray: 5 5
 ```
 
 ---
@@ -81,7 +81,6 @@ I moved beyond raw sensor data, engineering features that capture the *electroch
 │   ├── ml_pipeline.py      # End-to-end training & evaluation pipeline
 │   ├── experiments/        # Artifacts from training runs (Models, Logs, Plots)
 │   └── ml_results.txt      # Performance summary
-├── generate_report.py      # 📄 PDF Report Generator
 ├── Battery_Analytics_Report.pdf # Final Professional Report
 └── README.md               # Project Documentation
 ```

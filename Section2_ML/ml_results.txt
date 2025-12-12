@@ -1,0 +1,17 @@
+========================================
+MODEL PERFORMANCE REPORT
+========================================
+               Model        MAE          MSE       RMSE         R2
+4                MLP  12.037115   690.122512  24.230022 -16.814477
+0  Linear Regression  19.528707   484.001837  21.490780  -8.188776
+2      Random Forest  31.173575  1224.146922  34.469067 -23.681338
+3  Gradient Boosting  31.856446  1177.101885  33.806442 -22.851977
+1      Decision Tree  32.905989  1293.953238  35.591144 -25.966834
+
+Best Model based on MAE:
+Model    Decision Tree
+MAE          32.905989
+MSE        1293.953238
+RMSE         35.591144
+R2          -25.966834
+Name: 1, dtype: object
