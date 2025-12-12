@@ -43,10 +43,10 @@ graph TD
     G --> M[Final PDF Report];
     L --> M;
     
-    style A fill:#fff,stroke:#333,stroke-width:1px
-    style M fill:#fff,stroke:#333,stroke-width:1px
-    style Analytics_Engine fill:#fafafa,stroke:#999,stroke-dasharray: 5 5
-    style ML_Core fill:#fafafa,stroke:#999,stroke-dasharray: 5 5
+    style A fill:#2563eb,stroke:#1d4ed8,stroke-width:2px,color:#fff
+    style M fill:#16a34a,stroke:#15803d,stroke-width:2px,color:#fff
+    style Analytics_Engine fill:#edf2f7,stroke:#cbd5e0,stroke-dasharray: 5 5
+    style ML_Core fill:#edf2f7,stroke:#cbd5e0,stroke-dasharray: 5 5
 ```
 
 ---
