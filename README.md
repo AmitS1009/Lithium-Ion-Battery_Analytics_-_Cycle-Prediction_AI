@@ -76,10 +76,10 @@ I moved beyond raw sensor data, engineering features that capture the *electroch
 
 ```
 ├── Data/                   # Dataset directory (contains Battery_data.csv)
-├── Section1_Analytics/     # 🔍 Analytics Module
+├── Section1_Analytics/     # Analytics Module
 │   ├── analytics_main.py   # Main driver for session analysis
 │   └── plots/              # Generated visualizations (Time-series, Distributions)
-├── Section2_ML/            # 🧠 Machine Learning Module
+├── Section2_ML/            # Machine Learning Module
 │   ├── ml_pipeline.py      # End-to-end training & evaluation pipeline
 │   ├── experiments/        # Artifacts from training runs (Models, Logs, Plots)
 │   └── ml_results.txt      # Performance summary
